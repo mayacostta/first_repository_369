@@ -10,3 +10,5 @@ for word in words:
         
 for palavra, qtd in sorted(count.items(), key=lambda x: x[1], reverse=True):
     print(f"{palavra}: {qtd}")
+
+print("Bota pra moer")
